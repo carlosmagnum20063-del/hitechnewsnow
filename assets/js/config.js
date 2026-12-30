@@ -14,7 +14,12 @@ window.AFFILIATE_LINKS = {
   "soundcore-p20i": "#",
   "jlab-go-air-pop": "#",
   "tozo-t6": "#",
-  "skullcandy-dime-3": "#"
+  "skullcandy-dime-3": "#",
+  "iniu-power-bank-10k": "#",
+  "anker-nano-charger": "#",
+  "govee-led-strip": "#",
+  "lamicall-phone-stand": "#",
+  "braided-usbc-cable-3pack": "#"
 };
 document.addEventListener('DOMContentLoaded', function () {
   document.querySelectorAll('[data-affiliate]').forEach(function (a) {
