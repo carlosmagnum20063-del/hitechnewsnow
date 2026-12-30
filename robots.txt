@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://carlosmagnum20063-del.github.io/hitechnewsnow/sitemap.xml
+Sitemap: https://hitechnewsnow.com/sitemap.xml
