@@ -1,0 +1,25 @@
+/* ============================================================
+   AFFILIATE LINKS — EDIT HERE (single place)
+   When the Walmart / ClickBank / Digistore24 accounts are ready,
+   paste each product's affiliate URL between the quotes below.
+   Buttons marked with data-affiliate="key" pick the link up
+   automatically. Leave "#" while there is no affiliate link yet.
+   ============================================================ */
+window.AFFILIATE_LINKS = {
+  "hyperx-cloud-stinger-2": "#",
+  "razer-blackshark-v2-x": "#",
+  "logitech-g435": "#",
+  "logitech-g432": "#",
+  "turtle-beach-recon-70": "#",
+  "soundcore-p20i": "#",
+  "jlab-go-air-pop": "#",
+  "tozo-t6": "#",
+  "skullcandy-dime-3": "#"
+};
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('[data-affiliate]').forEach(function (a) {
+    var url = window.AFFILIATE_LINKS[a.getAttribute('data-affiliate')];
+    if (url && url !== '#') { a.href = url; }
+    else { a.addEventListener('click', function (e) { e.preventDefault(); alert('Affiliate link coming soon — check back shortly.'); }); }
+  });
+});
