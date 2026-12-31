@@ -19,7 +19,12 @@ window.AFFILIATE_LINKS = {
   "anker-nano-charger": "#",
   "govee-led-strip": "#",
   "lamicall-phone-stand": "#",
-  "braided-usbc-cable-3pack": "#"
+  "braided-usbc-cable-3pack": "#",
+  "logitech-g305": "#",
+  "razer-deathadder-essential": "#",
+  "logitech-g203": "#",
+  "steelseries-rival-3": "#",
+  "razer-cobra": "#"
 };
 document.addEventListener('DOMContentLoaded', function () {
   document.querySelectorAll('[data-affiliate]').forEach(function (a) {
