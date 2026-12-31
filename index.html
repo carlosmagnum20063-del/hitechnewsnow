@@ -12,9 +12,10 @@
 <link rel="stylesheet" href="assets/css/style.css">
 </head><body>
 <style>
-.htn-banner-top{position:relative;width:100vw;max-width:100vw;margin:0;padding:0;border-radius:0;overflow:hidden;height:min(47.583vw,560px);background:#eaf4ff}
-.htn-banner-top video,.htn-banner-top img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.htn-banner-top{position:relative;width:100vw;max-width:100vw;margin:0;padding:0;border-radius:0;overflow:hidden;height:clamp(200px,32vw,400px);background:#eaf4ff}
+.htn-banner-top video,.htn-banner-top img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block}
 .htn-banner-top img{display:none}
+.htn-banner-name{position:absolute;top:18px;left:22px;z-index:2;background:rgba(255,255,255,.92);color:#143c8c;font:700 clamp(18px,2.6vw,34px)/1.15 Arial,Helvetica,sans-serif;padding:10px 18px;border-radius:14px;box-shadow:0 4px 18px rgba(20,60,140,.18)}
 @media (prefers-reduced-motion:reduce){
   .htn-banner-top video{display:none}
   .htn-banner-top img{display:block}
@@ -25,6 +26,7 @@
     <source src="assets/img/banner-loop.webm" type="video/webm">
   </video>
   <img src="assets/img/banner-poster.jpg" alt="HiTech News Now — honest tech and gaming reviews">
+  <div class="htn-banner-name">HiTech News Now</div>
 </div>
 <header><div class="wrap">
 <a class="logo" href="">HiTech <span>News Now</span></a>
