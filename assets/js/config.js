@@ -24,7 +24,12 @@ window.AFFILIATE_LINKS = {
   "razer-deathadder-essential": "#",
   "logitech-g203": "#",
   "steelseries-rival-3": "#",
-  "razer-cobra": "#"
+  "razer-cobra": "#",
+  "jbl-go-4": "#",
+  "soundcore-select-4-go": "#",
+  "tribit-xsound-go": "#",
+  "anker-soundcore-2": "#",
+  "tribit-stormbox-micro-2": "#"
 };
 document.addEventListener('DOMContentLoaded', function () {
   document.querySelectorAll('[data-affiliate]').forEach(function (a) {
