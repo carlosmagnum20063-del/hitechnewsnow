@@ -35,6 +35,7 @@ window.AFFILIATE_LINKS = {
   "royal-kludge-rk61": "#",
   "royal-kludge-rk68": "#",
   "redragon-k617-fizz": "#",
+  "advanced-mitochondrial-formula": "https://www.advancedbionutritionals.com/DS24/Advanced-Mitochondrial/Too-Tired-To-Enjoy-It/HD.htm#aff=carlosmagnum123",
   "kitesurfing-course": "https://pay.hotmart.com/H109352252N?checkoutMode=10"  /* checkout Hotmart EN do guia de kitesurf (2027-01-02) */
 };
 document.addEventListener('DOMContentLoaded', function () {
