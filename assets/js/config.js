@@ -30,6 +30,11 @@ window.AFFILIATE_LINKS = {
   "tribit-xsound-go": "#",
   "anker-soundcore-2": "#",
   "tribit-stormbox-micro-2": "#",
+  "keychron-c3-pro": "#",
+  "redragon-k552": "#",
+  "royal-kludge-rk61": "#",
+  "royal-kludge-rk68": "#",
+  "redragon-k617-fizz": "#",
   "kitesurfing-course": "https://pay.hotmart.com/H109352252N?checkoutMode=10"  /* checkout Hotmart EN do guia de kitesurf (2027-01-02) */
 };
 document.addEventListener('DOMContentLoaded', function () {
