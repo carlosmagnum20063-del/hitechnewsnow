@@ -29,7 +29,8 @@ window.AFFILIATE_LINKS = {
   "soundcore-select-4-go": "#",
   "tribit-xsound-go": "#",
   "anker-soundcore-2": "#",
-  "tribit-stormbox-micro-2": "#"
+  "tribit-stormbox-micro-2": "#",
+  "kitesurfing-course": "#"  /* TODO: trocar pelo link real do checkout Hotmart (EN) quando o cadastro aprovar */
 };
 document.addEventListener('DOMContentLoaded', function () {
   document.querySelectorAll('[data-affiliate]').forEach(function (a) {
