@@ -30,7 +30,7 @@ window.AFFILIATE_LINKS = {
   "tribit-xsound-go": "#",
   "anker-soundcore-2": "#",
   "tribit-stormbox-micro-2": "#",
-  "kitesurfing-course": "#"  /* TODO: trocar pelo link real do checkout Hotmart (EN) quando o cadastro aprovar */
+  "kitesurfing-course": "https://pay.hotmart.com/H109352252N?checkoutMode=10"  /* checkout Hotmart EN do guia de kitesurf (2027-01-02) */
 };
 document.addEventListener('DOMContentLoaded', function () {
   document.querySelectorAll('[data-affiliate]').forEach(function (a) {
